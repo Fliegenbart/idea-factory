@@ -1,0 +1,365 @@
+{
+  "ideas": [
+    {
+      "id": "wellness-check-ins-katalog-lth0",
+      "title": "Wellness Check-ins Katalog",
+      "one_liner": "Durchsuchbarer Katalog für wellness check-ins",
+      "target_user": "Ehrenamtlicher",
+      "problem": "Ehrenamtlicher haben viele wellness check-ins aber keine gute Möglichkeit sie zu finden",
+      "solution": "Ein durchsuchbarer Katalog mit Filtern und Detailansichten",
+      "mvp_scope": [
+        "Suchfunktion mit Filtern",
+        "Grid/Listen-Ansicht",
+        "Detailseiten"
+      ],
+      "non_goals": [
+        "Bewertungen",
+        "Kommentare",
+        "Personalisierung"
+      ],
+      "pages": [
+        "/",
+        "/[id]",
+        "/search"
+      ],
+      "api_routes": [
+        "GET /api/items",
+        "GET /api/items/:id",
+        "GET /api/search"
+      ],
+      "data_model": {
+        "id": "number",
+        "name": "string",
+        "category": "string",
+        "tags": "array",
+        "details": "json"
+      },
+      "score": 26,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "crm-lite-generator-lth0",
+      "title": "CRM Lite Generator",
+      "one_liner": "Generiert crm lite basierend auf Eingaben",
+      "target_user": "Startup",
+      "problem": "Startup brauchen oft crm lite, aber die Erstellung ist mühsam",
+      "solution": "Ein Wizard der durch Fragen führt und am Ende crm lite generiert",
+      "mvp_scope": [
+        "Schritt-für-Schritt Wizard",
+        "Vorschau des Ergebnisses",
+        "Download/Export"
+      ],
+      "non_goals": [
+        "Templates speichern",
+        "Versionierung",
+        "Kollaboration"
+      ],
+      "pages": [
+        "/",
+        "/wizard",
+        "/result"
+      ],
+      "api_routes": [
+        "POST /api/generate",
+        "GET /api/preview"
+      ],
+      "data_model": {
+        "input_field_1": "string",
+        "input_field_2": "string",
+        "options": "json",
+        "output": "text"
+      },
+      "score": 26,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "crm-lite-generator-lth0",
+      "title": "CRM Lite Generator",
+      "one_liner": "Generiert crm lite basierend auf Eingaben",
+      "target_user": "Agentur",
+      "problem": "Agentur brauchen oft crm lite, aber die Erstellung ist mühsam",
+      "solution": "Ein Wizard der durch Fragen führt und am Ende crm lite generiert",
+      "mvp_scope": [
+        "Schritt-für-Schritt Wizard",
+        "Vorschau des Ergebnisses",
+        "Download/Export"
+      ],
+      "non_goals": [
+        "Templates speichern",
+        "Versionierung",
+        "Kollaboration"
+      ],
+      "pages": [
+        "/",
+        "/wizard",
+        "/result"
+      ],
+      "api_routes": [
+        "POST /api/generate",
+        "GET /api/preview"
+      ],
+      "data_model": {
+        "input_field_1": "string",
+        "input_field_2": "string",
+        "options": "json",
+        "output": "text"
+      },
+      "score": 24,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "podcast-tools-tracker-lth0",
+      "title": "Podcast Tools Tracker",
+      "one_liner": "Tägliches Tracking von podcast tools mit Verlaufsansicht",
+      "target_user": "Content Creator",
+      "problem": "Content Creator wollen ihre podcast tools über Zeit verfolgen, haben aber keine einfache Lösung",
+      "solution": "Ein Tracker der tägliche Einträge ermöglicht und den Verlauf visualisiert",
+      "mvp_scope": [
+        "Tägliche Eingabe-Maske",
+        "Kalender/Verlaufsansicht",
+        "Einfache Statistiken"
+      ],
+      "non_goals": [
+        "Erinnerungen/Notifications",
+        "Gamification",
+        "Social Features"
+      ],
+      "pages": [
+        "/",
+        "/history",
+        "/stats"
+      ],
+      "api_routes": [
+        "GET /api/entries",
+        "POST /api/entries",
+        "GET /api/stats"
+      ],
+      "data_model": {
+        "id": "number",
+        "date": "date",
+        "value": "number",
+        "notes": "string"
+      },
+      "score": 21,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "dashboard-builder-generator-lth0",
+      "title": "Dashboard Builder Generator",
+      "one_liner": "Generiert dashboard builder basierend auf Eingaben",
+      "target_user": "Hobbyist",
+      "problem": "Hobbyist brauchen oft dashboard builder, aber die Erstellung ist mühsam",
+      "solution": "Ein Wizard der durch Fragen führt und am Ende dashboard builder generiert",
+      "mvp_scope": [
+        "Schritt-für-Schritt Wizard",
+        "Vorschau des Ergebnisses",
+        "Download/Export"
+      ],
+      "non_goals": [
+        "Templates speichern",
+        "Versionierung",
+        "Kollaboration"
+      ],
+      "pages": [
+        "/",
+        "/wizard",
+        "/result"
+      ],
+      "api_routes": [
+        "POST /api/generate",
+        "GET /api/preview"
+      ],
+      "data_model": {
+        "input_field_1": "string",
+        "input_field_2": "string",
+        "options": "json",
+        "output": "text"
+      },
+      "score": 18,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "product-catalog-generator-lth0",
+      "title": "Product Catalog Generator",
+      "one_liner": "Generiert product catalog basierend auf Eingaben",
+      "target_user": "Product Owner",
+      "problem": "Product Owner brauchen oft product catalog, aber die Erstellung ist mühsam",
+      "solution": "Ein Wizard der durch Fragen führt und am Ende product catalog generiert",
+      "mvp_scope": [
+        "Schritt-für-Schritt Wizard",
+        "Vorschau des Ergebnisses",
+        "Download/Export"
+      ],
+      "non_goals": [
+        "Templates speichern",
+        "Versionierung",
+        "Kollaboration"
+      ],
+      "pages": [
+        "/",
+        "/wizard",
+        "/result"
+      ],
+      "api_routes": [
+        "POST /api/generate",
+        "GET /api/preview"
+      ],
+      "data_model": {
+        "input_field_1": "string",
+        "input_field_2": "string",
+        "options": "json",
+        "output": "text"
+      },
+      "score": 16,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "habit-tracker-manager-fuer-hr-manager-lth0",
+      "title": "Habit Tracker Manager für HR Manager",
+      "one_liner": "Ein einfaches Tool um habit tracker zu verwalten",
+      "target_user": "HR Manager",
+      "problem": "HR Manager haben Schwierigkeiten, ihre habit tracker zu organisieren und zu überblicken",
+      "solution": "Eine übersichtliche Web-App die habit tracker an einem Ort sammelt und verwaltet",
+      "mvp_scope": [
+        "Liste aller Einträge mit Suchfunktion",
+        "Formular zum Hinzufügen neuer Einträge",
+        "Export als CSV"
+      ],
+      "non_goals": [
+        "Multi-User Support",
+        "Cloud-Synchronisation",
+        "Mobile App"
+      ],
+      "pages": [
+        "/",
+        "/add",
+        "/export"
+      ],
+      "api_routes": [
+        "GET /api/items",
+        "POST /api/items",
+        "GET /api/export"
+      ],
+      "data_model": {
+        "id": "number",
+        "title": "string",
+        "description": "string",
+        "status": "enum",
+        "created_at": "date"
+      },
+      "score": 16,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "habit-tracker-generator-lth0",
+      "title": "Habit Tracker Generator",
+      "one_liner": "Generiert habit tracker basierend auf Eingaben",
+      "target_user": "Agentur",
+      "problem": "Agentur brauchen oft habit tracker, aber die Erstellung ist mühsam",
+      "solution": "Ein Wizard der durch Fragen führt und am Ende habit tracker generiert",
+      "mvp_scope": [
+        "Schritt-für-Schritt Wizard",
+        "Vorschau des Ergebnisses",
+        "Download/Export"
+      ],
+      "non_goals": [
+        "Templates speichern",
+        "Versionierung",
+        "Kollaboration"
+      ],
+      "pages": [
+        "/",
+        "/wizard",
+        "/result"
+      ],
+      "api_routes": [
+        "POST /api/generate",
+        "GET /api/preview"
+      ],
+      "data_model": {
+        "input_field_1": "string",
+        "input_field_2": "string",
+        "options": "json",
+        "output": "text"
+      },
+      "score": 16,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "podcast-tools-manager-fuer-qa-engineer-lth0",
+      "title": "Podcast Tools Manager für QA Engineer",
+      "one_liner": "Ein einfaches Tool um podcast tools zu verwalten",
+      "target_user": "QA Engineer",
+      "problem": "QA Engineer haben Schwierigkeiten, ihre podcast tools zu organisieren und zu überblicken",
+      "solution": "Eine übersichtliche Web-App die podcast tools an einem Ort sammelt und verwaltet",
+      "mvp_scope": [
+        "Liste aller Einträge mit Suchfunktion",
+        "Formular zum Hinzufügen neuer Einträge",
+        "Export als CSV"
+      ],
+      "non_goals": [
+        "Multi-User Support",
+        "Cloud-Synchronisation",
+        "Mobile App"
+      ],
+      "pages": [
+        "/",
+        "/add",
+        "/export"
+      ],
+      "api_routes": [
+        "GET /api/items",
+        "POST /api/items",
+        "GET /api/export"
+      ],
+      "data_model": {
+        "id": "number",
+        "title": "string",
+        "description": "string",
+        "status": "enum",
+        "created_at": "date"
+      },
+      "score": 15,
+      "template": "nextjs-prototype"
+    },
+    {
+      "id": "survey-tools-manager-fuer-startup-lth0",
+      "title": "Survey Tools Manager für Startup",
+      "one_liner": "Ein einfaches Tool um survey tools zu verwalten",
+      "target_user": "Startup",
+      "problem": "Startup haben Schwierigkeiten, ihre survey tools zu organisieren und zu überblicken",
+      "solution": "Eine übersichtliche Web-App die survey tools an einem Ort sammelt und verwaltet",
+      "mvp_scope": [
+        "Liste aller Einträge mit Suchfunktion",
+        "Formular zum Hinzufügen neuer Einträge",
+        "Export als CSV"
+      ],
+      "non_goals": [
+        "Multi-User Support",
+        "Cloud-Synchronisation",
+        "Mobile App"
+      ],
+      "pages": [
+        "/",
+        "/add",
+        "/export"
+      ],
+      "api_routes": [
+        "GET /api/items",
+        "POST /api/items",
+        "GET /api/export"
+      ],
+      "data_model": {
+        "id": "number",
+        "title": "string",
+        "description": "string",
+        "status": "enum",
+        "created_at": "date"
+      },
+      "score": 15,
+      "template": "nextjs-prototype"
+    }
+  ],
+  "generated_at": "2026-01-16T19:49:55.956Z",
+  "count": 10
+}

@@ -1,0 +1,35 @@
+{
+  "id": "crm-lite-generator-lth0",
+  "title": "CRM Lite Generator",
+  "one_liner": "Generiert crm lite basierend auf Eingaben",
+  "target_user": "Startup",
+  "problem": "Startup brauchen oft crm lite, aber die Erstellung ist mühsam",
+  "solution": "Ein Wizard der durch Fragen führt und am Ende crm lite generiert",
+  "mvp_scope": [
+    "Schritt-für-Schritt Wizard",
+    "Vorschau des Ergebnisses",
+    "Download/Export"
+  ],
+  "non_goals": [
+    "Templates speichern",
+    "Versionierung",
+    "Kollaboration"
+  ],
+  "pages": [
+    "/",
+    "/wizard",
+    "/result"
+  ],
+  "api_routes": [
+    "POST /api/generate",
+    "GET /api/preview"
+  ],
+  "data_model": {
+    "input_field_1": "string",
+    "input_field_2": "string",
+    "options": "json",
+    "output": "text"
+  },
+  "score": 26,
+  "template": "nextjs-prototype"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "idea-factory",
+  "version": "1.0.0",
+  "description": "Lokale Idea Factory - generiert täglich 3 Next.js Prototypen",
+  "private": true,
+  "scripts": {
+    "generate": "npx ts-node scripts/generate_daily_ideas.ts",
+    "scaffold": "npx ts-node scripts/scaffold_prototypes.ts",
+    "start:all": "bash scripts/run_all.sh",
+    "daily": "npm run generate && npm run scaffold",
+    "clean": "rm -rf prototypes/*"
+  },
+  "keywords": [
+    "idea-generation",
+    "prototyping",
+    "nextjs",
+    "scaffolding"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.17.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}

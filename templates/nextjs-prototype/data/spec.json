@@ -1,0 +1,35 @@
+{
+  "id": "template-prototype",
+  "title": "Template Prototype",
+  "one_liner": "Ein Basis-Template für schnelle Prototypen",
+  "target_user": "Entwickler und Product Owner",
+  "problem": "Prototypen von Grund auf neu zu erstellen ist zeitaufwändig",
+  "solution": "Ein vorkonfiguriertes Next.js Template mit allen wichtigen Komponenten",
+  "mvp_scope": [
+    "Startseite mit Spec-Anzeige",
+    "Demo-Seite mit Form und Table",
+    "CSV Export Funktionalität"
+  ],
+  "non_goals": [
+    "Authentifizierung",
+    "Persistente Datenbank",
+    "Deployment"
+  ],
+  "pages": [
+    "/",
+    "/demo"
+  ],
+  "api_routes": [
+    "GET /api/export",
+    "POST /api/export"
+  ],
+  "data_model": {
+    "id": "number",
+    "name": "string",
+    "email": "string",
+    "status": "enum(active, pending, inactive)",
+    "created_at": "date"
+  },
+  "score": 20,
+  "template": "nextjs-prototype"
+}

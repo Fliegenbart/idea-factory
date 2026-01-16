@@ -1,0 +1,37 @@
+{
+  "id": "wellness-check-ins-katalog-lth0",
+  "title": "Wellness Check-ins Katalog",
+  "one_liner": "Durchsuchbarer Katalog für wellness check-ins",
+  "target_user": "Ehrenamtlicher",
+  "problem": "Ehrenamtlicher haben viele wellness check-ins aber keine gute Möglichkeit sie zu finden",
+  "solution": "Ein durchsuchbarer Katalog mit Filtern und Detailansichten",
+  "mvp_scope": [
+    "Suchfunktion mit Filtern",
+    "Grid/Listen-Ansicht",
+    "Detailseiten"
+  ],
+  "non_goals": [
+    "Bewertungen",
+    "Kommentare",
+    "Personalisierung"
+  ],
+  "pages": [
+    "/",
+    "/[id]",
+    "/search"
+  ],
+  "api_routes": [
+    "GET /api/items",
+    "GET /api/items/:id",
+    "GET /api/search"
+  ],
+  "data_model": {
+    "id": "number",
+    "name": "string",
+    "category": "string",
+    "tags": "array",
+    "details": "json"
+  },
+  "score": 26,
+  "template": "nextjs-prototype"
+}

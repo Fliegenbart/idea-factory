@@ -1,0 +1,14 @@
+[
+  {
+    "dir": "/Users/davidwegener/idea-factory/prototypes/2026-01-16/01-wellness-check-ins-katalog",
+    "port": 3001
+  },
+  {
+    "dir": "/Users/davidwegener/idea-factory/prototypes/2026-01-16/02-crm-lite-generator",
+    "port": 3002
+  },
+  {
+    "dir": "/Users/davidwegener/idea-factory/prototypes/2026-01-16/03-crm-lite-generator",
+    "port": 3003
+  }
+]
